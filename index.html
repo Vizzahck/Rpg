@@ -169,6 +169,11 @@ render=function(){priorRender();if(!isHome)questRender();else if(page==='campaig
 const previousHeroBar=heroBar.querySelectorAll('button');previousHeroBar[1].onclick=()=>{if(!drawer||view!=='dados')setView('dados');roll(20,true)};
 const quick=node('div','quick-guide','Toque no personagem e depois em uma casa livre para mover. Abra Dados ou Ficha apenas quando precisar.');map.insertBefore(quick,$('board'));const oldSelect=$('characters').onchange;$('characters').onchange=e=>{oldSelect(e);if(role==='player'){selected=current().tokens.find(t=>t.char===player().id)?.id||null;renderBoard()}};
 const oldImport4=$('file').onchange;$('file').onchange=async e=>{await oldImport4(e);if(isHome)homePageTo(page==='settings'?'settings':'campaigns')};
+
+const closePanel=button('Fechar painel',()=>closeDrawer());side.prepend(closePanel);
+$('board').addEventListener('click',e=>{if(role!=='player')return;let cell=e.target.closest('.cell');if(!cell)return;let i=[...$('board').children].indexOf(cell),c=current(),own=c.tokens.find(t=>t.char===player().id),occupant=c.tokens.find(t=>t.x===i%10&&t.y===Math.floor(i/10));if(!own||(occupant&&occupant.id!==own.id)){e.stopImmediatePropagation();return}selected=own.id},true);
+const previousSetRole=setRole;setRole=function(v){previousSetRole(v);if(v==='player'){selected=current().tokens.find(t=>t.char===player().id)?.id||null;renderBoard()}};modeSelect.onchange=()=>setRole(modeSelect.value);
+const heroTitle=hero.querySelector('h2');heroTitle.textContent='Sua próxima aventura.';
 header.querySelector('.badge').textContent='MESA DIGITAL / V0.4';
 
 showHome();closeDrawer();
