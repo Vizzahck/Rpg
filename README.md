@@ -43,3 +43,12 @@ As imagens são armazenadas junto à campanha em formato raster, incluídas nos 
 - Modos de interface mestre/jogador: somente alternância visual local, não controle de acesso nem multiplayer. Ações e regras continuam adjudicadas pelo mestre.
 - Mantém o formato de dados e a chave de salvamento anteriores. Recomenda-se exportar backup antes de atualizar. O gerador próprio não incorpora código ou assets dos geradores externos; a importação manual da v0.2 continua disponível.
 - Ainda não houve teste de execução em navegador ou Android; multiplayer, IA, APK e animações de movimento permanecem pendentes.
+
+## V0.4 — Primeira aventura guiada
+
+- Menu Jogar, Meus personagens, Minhas campanhas e Configurações.
+- Criação guiada de personagem e campanha; três classes iniciais, atributos editáveis, aparência e inventário inicial.
+- Aventura solo O Farol de Valeverde: três capítulos com testes D20, dificuldades, XP, consequências narrativas e progresso persistente.
+- Mesa livre para mestre humano, painéis retráteis e mapa em destaque.
+- Ações livres podem ser registradas no diário; o tutorial automatiza apenas escolhas previstas. Não possui mestre IA nem multiplayer; as opções de sala estão desabilitadas.
+- Mantém a chave de salvamento e estrutura anterior. JavaScript passou na verificação sintática; ainda falta testar os fluxos em navegador e Android.
