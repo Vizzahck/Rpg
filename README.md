@@ -34,3 +34,12 @@ Não possui multiplayer, autenticação, mestre IA, rolagens privadas, combate a
 - Kenney Tiny Dungeon: extraia o pacote CC0, selecione PNG individual ou recorte a folha de tiles em quadros de 16 px. Aplique a piso, parede, água ou miniatura. Fonte: https://kenney.nl/assets/tiny-dungeon.
 
 As imagens são armazenadas junto à campanha em formato raster, incluídas nos backups JSON e exibidas sem chamadas externas durante a partida. O limite total de dados após importação é de aproximadamente 4 MB de texto JSON; use arquivos pequenos. O fundo visual é ajustado à grade quadrada 10x10; a geometria, escala e colisão não são importadas automaticamente. Sprites são quadros estáticos. Os geradores continuam externos: não estão incorporados ou automatizados. Nenhum pacote gráfico de terceiros foi redistribuído no repositório. A oficina ainda precisa de testes em navegador e Android.
+
+## Interface de jogo (v0.3)
+
+- Tela inicial de campanhas, mesa central e abas de dados, turnos, ficha, inventário, mestre e oficina.
+- Gerador próprio de pixel art com quatro biomas (floresta, masmorra, vila e deserto), seed reproduzível e obstáculos; novas campanhas começam com floresta procedural. Campanhas anteriores mantêm seus terrenos e mapas importados.
+- Miniaturas 2D estáticas geradas localmente, personalização de pele, cabelo, roupa e estilo, animação visual de rolagem e resumo de PV.
+- Modos de interface mestre/jogador: somente alternância visual local, não controle de acesso nem multiplayer. Ações e regras continuam adjudicadas pelo mestre.
+- Mantém o formato de dados e a chave de salvamento anteriores. Recomenda-se exportar backup antes de atualizar. O gerador próprio não incorpora código ou assets dos geradores externos; a importação manual da v0.2 continua disponível.
+- Ainda não houve teste de execução em navegador ou Android; multiplayer, IA, APK e animações de movimento permanecem pendentes.
